@@ -1,0 +1,16 @@
+
+# WordPress configuration and secrets
+wp-config.php
+
+# WordPress user uploads
+wp-content/uploads/
+
+# Cache and temporary files
+wp-content/cache/
+wp-content/upgrade/
+*.log
+
+# Local environment files
+.env
+.env.*
+!.env.example
